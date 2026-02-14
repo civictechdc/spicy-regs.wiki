@@ -6,10 +6,6 @@ Welcome to the Spicy Regs wiki — the central knowledge base for the project.
 - [[About Spicy Regs]]
 - [[Roadmap]]
 
-## 💰 Grants & Funding
-- [[Grant Research]] — Active funding opportunities for the project
-- [[Mozilla Democracy x AI Application]] — Application draft and materials
-
 ## 📚 Education
 - [[How Federal Rulemaking Works]]
 - [[Understanding Regulations.gov]]
@@ -17,6 +13,6 @@ Welcome to the Spicy Regs wiki — the central knowledge base for the project.
 - [[Key Federal Agencies]]
 - [[Civic Tech 101]]
 
-## 📢 Marketing & Outreach
-- [[Content Calendar]]
-- [[Pitch Materials]]
+## 🤝 Contributing
+- [[Getting Started]]
+- [[Data Pipeline Overview]]
