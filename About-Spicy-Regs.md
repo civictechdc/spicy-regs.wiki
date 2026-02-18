@@ -36,7 +36,8 @@ This means **no backend server is needed** for queries. Your browser does the wo
 
 ## How to Use It
 
-- **Browse the app** at [spicy-regs.vercel.app](https://spicy-regs.vercel.app) (or wherever the current deployment lives)
+- **Browse the app** at [app.spicy-regs.dev](https://app.spicy-regs.dev) or [spicy-regs.vercel.app](https://spicy-regs.vercel.app)
+- **Filter by "Open for Comment"** to find dockets currently accepting public comments (live as of Feb 2025)
 - **Explore Jupyter notebooks** in the [/notebooks](https://github.com/civictechdc/spicy-regs/tree/main/notebooks) directory for data analysis examples
 - **Run queries** directly against the public Parquet files using DuckDB, Python, R, or any tool that reads Parquet
 

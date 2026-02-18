@@ -26,4 +26,3 @@ Spicy Regs is an open platform for exploring and analyzing U.S. federal regulato
 
 - **GitHub:** [civictechdc/spicy-regs](https://github.com/civictechdc/spicy-regs)
 - **Slack:** [#spicy-regs](https://civictechdc.slack.com/archives/C09H576E6LU)
-- **Notebooks:** [Launch on Binder](https://mybinder.org/v2/gh/civictechdc/spicy-regs/HEAD?urlpath=%2Fdoc%2Ftree%2Fnotebooks%2FREADME.md)
