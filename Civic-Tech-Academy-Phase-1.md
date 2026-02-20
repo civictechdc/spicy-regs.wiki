@@ -1,6 +1,6 @@
-# Data Academy Curriculum - Phase 1: Foundations
+# Civic Tech Academy - Phase 1: Foundations
 
-Welcome to the Spicy Regs Data Academy! This curriculum teaches data science fundamentals using real federal regulatory data. Phase 1 focuses on the foundations of open source development.
+Welcome to the Civic Tech Academy! This curriculum teaches data science fundamentals using real federal regulatory data. Phase 1 focuses on the foundations of open source development.
 
 ## Course Overview
 
