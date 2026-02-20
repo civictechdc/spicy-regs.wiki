@@ -17,6 +17,10 @@ Spicy Regs is an open platform for exploring and analyzing U.S. federal regulato
 - [[Guide to Reading a Docket]] — Practical guide to navigating a regulatory docket
 - [[Key Federal Agencies]] — Top agencies by regulatory activity and comment volume
 
+## 🎓 Data Academy
+
+- [[Data Academy Phase 1]] — Foundations of open source development (GitHub, Git, SDLC)
+
 ## 🤝 Getting Involved
 
 - [[Getting Started]] — How to contribute to Spicy Regs (for new volunteers)
